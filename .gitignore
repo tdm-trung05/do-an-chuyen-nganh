@@ -1,0 +1,17 @@
+# File cấu hình thật (chứa mật khẩu CSDL)
+config/config.php
+
+# File tải lên
+uploads/products/*
+uploads/news/*
+uploads/docs/*
+!uploads/products/.gitkeep
+!uploads/news/.gitkeep
+!uploads/docs/.gitkeep
+
+# Hệ thống
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
