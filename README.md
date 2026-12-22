@@ -1,6 +1,6 @@
 # ĐiệnNhà – Hệ thống quản lý và kinh doanh thiết bị điện gia dụng trực tuyến
 
-Đồ án tốt nghiệp – Trường Đại học Công nghệ Sài Gòn, Khoa Công nghệ Thông tin (2026).
+Đồ án chuyên ngành – Trường Đại học Công nghệ Sài Gòn, Khoa Công nghệ Thông tin (2026).
 Người hướng dẫn: ThS. Trịnh Thanh Duy. Sinh viên: Trương Đặng Minh Trung (DH52302155), Lê Đinh Văn Ron (DH52301685).
 
 Website bán thiết bị điện gia dụng Legrand, gồm khu khách hàng và khu quản trị phân quyền theo vai trò. Toàn bộ số liệu lấy từ MySQL.
@@ -58,7 +58,7 @@ Lưu ý khi dùng CSDL đã có từ bản cũ: các view báo biểu BB06, BB07
 Sự kiện `ev_HuyDonQuaHan` ở cuối `schema.sql` (tự hủy đơn chuyển khoản quá hạn mỗi 5 phút) là tùy chọn; thiếu quyền EVENT thì bỏ qua câu này. Khi đó đơn quá hạn vẫn được hủy mỗi khi có người mở trang đơn hàng hoặc thanh toán.
 
 ## Dữ liệu mẫu và tài khoản dùng thử
-`database/schema.sql` có 20 sản phẩm (17 bán thẳng, 3 bán theo báo giá), 5 dòng sản phẩm, 3 phiếu nhập, 5 đơn hàng đủ các trạng thái. Mã hàng đuôi "DEMO", giá và thông số là dữ liệu giả, cần thay bằng dữ liệu thật trước khi đưa vào sử dụng.
+`database/schema.sql` có 320 sản phẩm (306 niêm yết giá, 14 liên hệ báo giá), 5 dòng sản phẩm, 3 phiếu nhập, 5 đơn hàng đủ các trạng thái. Mã hàng mẫu và các giá/thông số dùng cho mục đích học tập, cần thay bằng dữ liệu thật trước khi đưa vào sử dụng.
 
 Mật khẩu chung của các tài khoản mẫu là `123456`. **Chỉ dùng để chạy thử; phải đổi hoặc xóa khi triển khai thật.**
 

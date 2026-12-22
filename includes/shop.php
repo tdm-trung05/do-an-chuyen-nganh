@@ -1300,6 +1300,12 @@ function warranty_create(int $userId, int $orderId, int $productId, string $type
     if (!$row || $row['NgayHoanTat'] === null) {
         return ['ok' => false, 'msg' => 'Chỉ nhận yêu cầu cho sản phẩm thuộc đơn hàng đã hoàn tất của bạn.'];
     }
+    if ($type === 'Bảo hành' && (int) $row['ThoiGianBH'] <= 0) {
+        return ['ok' => false, 'msg' => 'Sản phẩm này không áp dụng bảo hành (chỉ nhận đổi trả trong thời hạn đổi trả).'];
+    }
+    if ($type === 'Đổi trả' && (int) $row['SoNgayDoiTra'] <= 0) {
+        return ['ok' => false, 'msg' => 'Sản phẩm này không áp dụng đổi trả.'];
+    }
     $done  = new DateTimeImmutable($row['NgayHoanTat']);
     $limit = $type === 'Đổi trả'
         ? $done->modify('+' . (int) $row['SoNgayDoiTra'] . ' days')

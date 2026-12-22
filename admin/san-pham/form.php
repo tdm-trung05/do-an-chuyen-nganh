@@ -201,7 +201,7 @@ admin_begin($p ? 'Sản phẩm ' . $p['MaHang'] : 'Thêm sản phẩm', 'san-pha
     syncPrice();
 
     // Nạp thông số theo danh mục ngay trên trình duyệt, giữ các giá trị đã gõ và không làm mất ảnh đã chọn
-    var specMap = <?= json_encode($allSpecMap, JSON_UNESCAPED_UNICODE) ?>;
+    var specMap = <?= json_encode($allSpecMap, JSON_UNESCAPED_UNICODE | JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT) ?>;
     var typedValues = {};
     var dmSel = document.getElementById('dm');
     var specFields = document.getElementById('specFields');
